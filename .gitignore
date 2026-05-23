@@ -1,0 +1,9 @@
+__pycache__/
+.vscode/
+.venv/
+venv/
+.env
+
+presets/
+models/wd-eva02-large-tagger-v3.csv
+models/wd-eva02-large-tagger-v3.onnx
